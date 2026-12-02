@@ -85,7 +85,7 @@ const conteudo = [
     },
     {
         dia: 'Dia 10',
-        assunto: 'Estilizando telas de login e cadastro',
+        assunto: 'Estilizando uma calculadora básica',
         conteudo: 'Formatação de textos: tamanho, peso, cor, alinhamento e espaçamento. Organização do CSS em arquivos com @import e uso de variáveis CSS. Ícones e fontes do Google. Transições suaves. Construção de dois formulários completos, com os estados hover, focus e disabled.',
         cargaHoraria: '3 horas'
     },
@@ -104,13 +104,13 @@ const conteudo = [
     {
         dia: 'Dia 13',
         assunto: 'Implementação do projeto final - Parte II',
-        conteudo: 'Conclusão do projeto final: implementação das funcionalidades com JavaScript, ajustes de layout, testes e apresentação dos resultados.',
+        conteudo: 'Conclusão do projeto final: implementação das funcionalidades com JavaScript, ajustes de layout e apresentação dos resultados.',
         cargaHoraria: '3 horas'
     },
     {
         dia: 'Dia 14',
         assunto: 'Apresentação do projeto final',
-        conteudo: 'Apresentação dos projetos pelos alunos, devolutiva do professor e encerramento do curso.',
+        conteudo: 'Apresentação do(s) projeto(s) pelos alunos, devolutiva do professor e encerramento do curso.',
         cargaHoraria: '1 hora'
     }
 ];
