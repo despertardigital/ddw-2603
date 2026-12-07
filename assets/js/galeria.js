@@ -37,10 +37,10 @@ render(images1, 'galeria-sala');
 
 // Galeria de fotos do projeto final
 
-srcText = "projeto/foto?.jpg";
+srcText = "projeto/foto?.png";
 altText = "Foto ?";
 
-let images2 = Array.from({ length: 0 });
+let images2 = Array.from({ length: 3 });
 
 images2 = images2.map((item, key) => {
     let index = ++key;

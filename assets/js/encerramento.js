@@ -9,7 +9,7 @@ const html = alunos
 .filter(aluno => aluno.ativo)
 .map((aluno, index) => {
     return `
-        <li class="disabled">
+        <li>
             <div class="student">
                 <div class="avatar ${ cores[index] }">${aluno.avatar}</div>
                 <a href="${aluno.urlEncerramento}" target="_blank">${aluno.nome}</a>

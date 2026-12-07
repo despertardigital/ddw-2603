@@ -50,6 +50,12 @@ a.btn {
     transition: all 0.4s;
 }
 
+a.disabled {
+    pointer-events: none !important;
+    filter: grayscale();
+    opacity: 0.4;
+}
+
 a.btn-secondary {
     border-color: var(--border);
     color: var(--text-2);
