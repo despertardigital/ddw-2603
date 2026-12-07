@@ -32,13 +32,13 @@ const conteudo = [
     {
         dia: 'Dia 1',
         assunto: 'Fundamentos da Web',
-        conteudo: 'Tecnologias por trás de uma página Web e arquitetura cliente/servidor. Origem e evolução do HTML. Noções de programação e anatomia básica de um documento HTML.',
+        conteudo: 'Tecnologias por trás de uma página Web e arquitetura cliente/servidor. Origem e evolução do HTML. Noções de programação e anatomia básica de um documento HTML. Construção da primeira página no Bloco de Notas.',
         cargaHoraria: '3 horas'
     },
     {
         dia: 'Dia 2',
-        assunto: 'Tags de texto e listas',
-        conteudo: 'Tags de título e parágrafo, formatação de texto com negrito, itálico e sublinhado, e criação de listas ordenadas e não ordenadas.',
+        assunto: 'Ambiente de desenvolvimento, tags de texto e listas',
+        conteudo: 'Instalação do ambiente de desenvolvimento. Tags de título e parágrafo, formatação de texto com negrito, itálico e sublinhado, e criação de listas ordenadas e não ordenadas.',
         cargaHoraria: '3 horas'
     },
     {
@@ -49,7 +49,7 @@ const conteudo = [
     },
     {
         dia: 'Dia 4',
-        assunto: 'Construindo uma Loja virtual',
+        assunto: 'Construção de uma loja virtual',
         conteudo: 'Desenvolvimento de uma loja virtual com quatro páginas interligadas, aplicando navegação entre páginas, imagens, tags de texto e tabelas na organização dos produtos e do carrinho de compras.',
         cargaHoraria: '3 horas'
     },
@@ -62,7 +62,7 @@ const conteudo = [
     {
         dia: 'Dia 6',
         assunto: 'Introdução ao CSS',
-        conteudo: 'Origem e evolução do CSS. Conceito e finalidades do CSS. Formas de aplicação do CSS (inline, interno e externo), sintaxe, primeiras regras CSS.',
+        conteudo: 'Conceito e finalidades do CSS. Formas de aplicação do CSS (inline, interno e externo), sintaxe e primeiras regras CSS.',
         cargaHoraria: '3 horas'
     },
     {
@@ -86,34 +86,35 @@ const conteudo = [
     {
         dia: 'Dia 10',
         assunto: 'Estilizando uma calculadora básica',
-        conteudo: 'Formatação de textos: tamanho, peso, cor, alinhamento e espaçamento. Organização do CSS em arquivos com @import e uso de variáveis CSS. Ícones e fontes do Google. Transições suaves. Construção de dois formulários completos, com os estados hover, focus e disabled.',
+        conteudo: 'Formatação de textos: tamanho, peso, cor, alinhamento e espaçamento. Organização do CSS em arquivos com @import e uso de variáveis CSS. Ícones e fontes do Google. Transições suaves. Construção de um formulário completo com os estados hover, focus e disabled.',
         cargaHoraria: '3 horas'
     },
     {
         dia: 'Dia 11',
         assunto: 'Noções de JavaScript',
-        conteudo: 'O que é a linguagem e como ela é executada no navegador. Inclusão de scripts em páginas HTML. Variáveis, tipos de dados e operadores aritméticos e de comparação. Estruturas condicionais com if/else e switch/case. Funções. Seleção de elementos HTML pelo DOM.',
+        conteudo: 'O que é a linguagem e como ela é executada no navegador. Inclusão de scripts em páginas HTML. Variáveis, tipos de dados e operadores aritméticos e de comparação. Estruturas condicionais com if/else e switch/case. Funções. Seleção de elementos HTML pelo DOM. Eventos: onclick, onchange, onload e onsubmit.',
         cargaHoraria: '3 horas'
     },
     {
         dia: 'Dia 12',
         assunto: 'Implementação do projeto final - Parte I',
-        conteudo: 'Planejamento e início do projeto final da turma: definição das páginas e funcionalidades, criação da estrutura HTML e dos primeiros estilos.',
+        conteudo: 'Apresentação do projeto final da turma e da organização de pastas e arquivos. Construção da estrutura HTML e estilização dos componentes de interface.',
         cargaHoraria: '3 horas'
     },
     {
         dia: 'Dia 13',
         assunto: 'Implementação do projeto final - Parte II',
-        conteudo: 'Conclusão do projeto final: implementação das funcionalidades com JavaScript, ajustes de layout e apresentação dos resultados.',
+        conteudo: 'Conclusão do projeto final: estilização das páginas, implementação das funcionalidades com JavaScript, ajustes de layout e publicação do projeto no GitHub Pages.',
         cargaHoraria: '3 horas'
     },
     {
         dia: 'Dia 14',
         assunto: 'Apresentação do projeto final',
-        conteudo: 'Apresentação do(s) projeto(s) pelos alunos, devolutiva do professor e encerramento do curso.',
+        conteudo: 'Apresentação dos projetos pelos alunos, devolutiva do professor e encerramento do curso.',
         cargaHoraria: '1 hora'
     }
 ];
+
 
 const ul = document.querySelector('#conteudo-programatico');
 
