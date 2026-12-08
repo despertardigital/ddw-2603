@@ -1,10 +1,10 @@
 const projetos = [
-    { aluno: 'ANA PATRÍCIA ROMÃO BELO', url: '#', publicado: !true },
-    { aluno: 'ANGELO AUGUSTO NOGUEIRA DA SILVA FILHO', url: '#', publicado: !true },
-    { aluno: 'CÁCIO DAVI SIQUEIRA BARROSO', url: '#', publicado: !true },
-    { aluno: 'EMERSON DAVI LIMA DE MELO', url: '#', publicado: !true },
-    { aluno: 'GUSTAVO SANTOS DE OLIVEIRA', url: '#', publicado: !true },
-    { aluno: 'ISAAC FELIPE DA SILVA FERREIRA', url: '#', publicado: !true }
+    { aluno: 'ANA PATRÍCIA ROMÃO BELO', github: 'anapatromao-cmd', publicado: true },
+    { aluno: 'ANGELO AUGUSTO NOGUEIRA DA SILVA FILHO', github: 'angeloangelo036', publicado: true },
+    { aluno: 'CÁCIO DAVI SIQUEIRA BARROSO', github: 'samuelgsete', publicado: true },
+    { aluno: 'EMERSON DAVI LIMA DE MELO', github: 'samuelgsete', publicado: true },
+    { aluno: 'GUSTAVO SANTOS DE OLIVEIRA', github: 'gustavosantos377', publicado: true },
+    { aluno: 'ISAAC FELIPE DA SILVA FERREIRA', github: 'Isaac20Y', publicado: true }
 ];
 
 const group = document.querySelector('.cards-group');
@@ -25,7 +25,7 @@ projetos.forEach(projeto => {
             <h1>Média Escolar</h1>
             <p>${projeto.aluno}</p>
 
-            <a href="${projeto.url}" class="btn btn-primary block disabled" target="_blank">
+            <a href="https://${projeto.github}.github.io/media-escolar" class="btn btn-primary block" target="_blank">
                 Ver página <i data-lucide="square-arrow-out-up-right"></i>
             </a>
         </div>
