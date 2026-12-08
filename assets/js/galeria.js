@@ -57,7 +57,7 @@ render(images2, 'galeria-projeto');
 srcText = "certificacao/foto?.jpg";
 altText = "Foto ?";
 
-let images3 = Array.from({ length: 0 });
+let images3 = Array.from({ length: 14 });
 
 images3 = images3.map((item, key) => {
     let index = ++key;
